@@ -1,0 +1,6 @@
+{
+  "name": "OlympiadOS",
+  "description": "Integrated academic preparation, Olympiad practice, source verification, scheduling, analytics, and scientific research platform for IOI, IPhO, IMO, IOAI, and ISEF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
